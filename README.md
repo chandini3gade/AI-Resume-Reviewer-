@@ -20,6 +20,8 @@ An interactive Python-based web application that helps students and job seekers 
 - Python
 - Streamlit
 - PDFPlumber
+- Google Gemini API
+- Google GenAI SDK
 - Scikit-learn
 - Pandas
 - Regular Expressions
